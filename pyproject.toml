@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-eval-flakiness-wilson-scorer"
+version = "0.1.0"
+description = "Computes pass@k, pass^k consistency, 95% Wilson score confidence intervals, and two-proportion z-tests for agent CI gating"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+agent-eval-flakiness-wilson-scorer = "agent_eval_flakiness_wilson_scorer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent_eval_flakiness_wilson_scorer*"]
